@@ -1,3 +1,10 @@
+# minecraft:component
+(Only in 1.21.4)
+Backports the minecraft:component property from the 1.21.5 snapshots. 
+
+More info here
+[https://minecraft.wiki/w/Items_model_definition#component_2](https://minecraft.wiki/w/Items_model_definition#component_2)
+
 # extra:instrument
 
 Allows models to be selected based on the item's instrument component
