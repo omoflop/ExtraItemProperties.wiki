@@ -1,5 +1,5 @@
 # minecraft:component
-(Only in 1.21.4)
+(Only in 1.21.4, and mod version 1.1.0+)
 Backports the minecraft:component property from the 1.21.5 snapshots. 
 
 More info here
